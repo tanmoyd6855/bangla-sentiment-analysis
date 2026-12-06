@@ -1,0 +1,10 @@
+{
+    "best_feature": "Character TF-IDF",
+    "best_model": "Linear SVM",
+    "validation_accuracy": 0.7488789237668162,
+    "validation_macro_f1": 0.7492274877221831,
+    "test_accuracy": 0.7645739910313901,
+    "test_macro_precision": 0.7653840314110393,
+    "test_macro_recall": 0.7645690723937153,
+    "test_macro_f1": 0.7647085526209167
+}
