@@ -1,0 +1,18 @@
+{
+    "dataset_name": "BLUGE-TSC",
+    "total_training_records": 17836,
+    "unique_sentences": 17327,
+    "duplicate_sentences": 509,
+    "missing_text_values": 0,
+    "missing_label_values": 0,
+    "average_word_count": 11.753027584660238,
+    "median_word_count": 10.0,
+    "average_character_count": 69.72140614487553,
+    "records_with_english": 9,
+    "records_with_symbols": 69,
+    "sentiment_distribution": {
+        "Neutral": 5945,
+        "Positive": 5946,
+        "Negative": 5945
+    }
+}

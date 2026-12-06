@@ -1,0 +1,57 @@
+{
+    "project": "Bengali Sentiment Analysis",
+    "dataset": "BLUGE-TSC",
+    "total_records": 22296,
+    "splits": {
+        "train": 17836,
+        "validation": 2230,
+        "test": 2230
+    },
+    "features": {
+        "bag_of_words": {
+            "train_shape": [
+                17836,
+                4035
+            ],
+            "validation_shape": [
+                2230,
+                4035
+            ],
+            "test_shape": [
+                2230,
+                4035
+            ],
+            "vocabulary_size": 4035
+        },
+        "word_tfidf": {
+            "train_shape": [
+                17836,
+                19815
+            ],
+            "validation_shape": [
+                2230,
+                19815
+            ],
+            "test_shape": [
+                2230,
+                19815
+            ],
+            "vocabulary_size": 19815
+        },
+        "character_tfidf": {
+            "train_shape": [
+                17836,
+                30000
+            ],
+            "validation_shape": [
+                2230,
+                30000
+            ],
+            "test_shape": [
+                2230,
+                30000
+            ],
+            "vocabulary_size": 30000
+        }
+    }
+}

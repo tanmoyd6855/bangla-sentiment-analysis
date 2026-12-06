@@ -1,0 +1,12 @@
+{
+    "project": "Bengali Sentiment Analysis",
+    "original_model": "Linear SVM",
+    "feature_representation": "Character TF-IDF",
+    "best_parameters": {
+        "C": 0.5,
+        "class_weight": null
+    },
+    "cross_validation_macro_f1": 0.750013980332347,
+    "original_validation_macro_f1": 0.7492274877221831,
+    "optimized_validation_macro_f1": 0.7487442564435942
+}

@@ -1,0 +1,20 @@
+{
+    "project": "Bengali Sentiment Analysis",
+    "dataset": "BLUGE-TSC",
+    "experiments_completed": 9,
+    "feature_representations": [
+        "BoW",
+        "Word TF-IDF",
+        "Character TF-IDF"
+    ],
+    "algorithms": [
+        "Logistic Regression",
+        "Multinomial Naive Bayes",
+        "Linear SVM"
+    ],
+    "best_feature": "Character TF-IDF",
+    "best_algorithm": "Linear SVM",
+    "best_validation_macro_f1": 0.7492274877221831,
+    "final_test_accuracy": 0.7645739910313901,
+    "final_test_macro_f1": 0.7647085526209167
+}
