@@ -59,16 +59,16 @@ Replace the placeholders below with your actual experimental results.
 
 | Metric | Final model |
 |---|---:|
-| Validation Accuracy | [Insert result] |
-| Validation Macro F1 | [Insert result] |
-| Test Accuracy | [Insert result] |
-| Test Macro F1 | [Insert result] |
+| Validation Accuracy | [74.92] |
+| Validation Macro F1 | [75%] |
+| Test Accuracy | [76.46%] |
+| Test Macro F1 | [76.47%] |
 
-**Selected feature extraction method:** [Insert method]
+**Selected feature extraction method:** [Character TF-IDF]
 
-**Selected model:** [Insert model]
+**Selected model:** [Linear SVM]
 
-**Optimized hyperparameters:** [Insert parameters]
+**Optimized hyperparameters:** [C=0.5, class_weight=None]
 
 See the `reports/` directory for the model comparison, classification report, and confusion matrix.
 
